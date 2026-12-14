@@ -25,6 +25,8 @@ A desktop AI for academic work that started from a need and is now heading to a 
 
 `Electron` `JavaScript` `Cloudflare Workers`
 
+<p align="center"><img src="assets/divider-mist.webp" width="40%" alt=""></p>
+
 <img src="assets/card-orbnova-v2.webp" alt="ORB NOVA's studio library of published space videos" width="100%">
 
 ### ORB NOVA
@@ -35,6 +37,8 @@ A YouTube channel that runs itself: one command takes a space topic all the way 
 
 `Python` `FFmpeg` `LLMs`
 
+<p align="center"><img src="assets/divider-mist.webp" width="40%" alt=""></p>
+
 <img src="assets/card-pennyscan.webp" alt="PennyScan's live breakout radar for small-cap stocks" width="100%">
 
 ### PennyScan
@@ -44,6 +48,8 @@ My own trading terminal for US penny stocks, built around my evening market hour
 **Live odds of +20% before −10%** · **Model tested on 15,000 breakouts** · **Entry, target and exit for every pick** · **News and SEC filings read for each move**
 
 `Next.js` `TypeScript` `Python`
+
+<p align="center"><img src="assets/divider-mist.webp" width="40%" alt=""></p>
 
 <img src="assets/card-wildguard.webp" alt="WildGuard Kerala's landing page" width="100%">
 
