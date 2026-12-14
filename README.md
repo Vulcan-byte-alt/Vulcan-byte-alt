@@ -27,7 +27,13 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 </table>
 
 **Lumen** · Electron · JavaScript · Cloudflare Workers
-<br>A friend was writing a thesis in Arabic and asked if I could help. I ended up building a whole app for it. It's had 52 updates in five weeks, each one chasing something I wasn't happy with yet: a reply that felt slow, an Arabic PDF that wasn't typeset quite right, a screen that looked a little off. It even changes its look with the seasons.
+<br>A friend was writing a thesis in Arabic and asked if I could help. I ended up building a desktop app around how a thesis actually gets written:
+
+- **It writes the finished document, not just replies.** Word and PDF files up to full thesis length, properly typeset in Arabic, with references pulled from academic sources like CORE, Zenodo and Europe PMC, so the citations exist.
+- **It reads your own papers.** Even scanned PDFs go through offline OCR in Arabic, French and English, and every answer points to the passage it came from.
+- **It speaks the way people actually write.** Moroccan and Algerian Darija in Arabic or Latin letters, plus French and English, with the whole interface mirrored right to left.
+- **Nothing sensitive on the user's PC.** Requests go through my own Cloudflare Worker with per-user limits, API keys stay encrypted, and the app window is sandboxed.
+- **Its own release system.** 52 updates in five weeks, delivered in chunks with one-command rollback. Each one chased something I wasn't happy with yet: a reply that felt slow, an Arabic PDF that wasn't typeset quite right, a screen that looked a little off. It even changes its look with the seasons.
 
 **PennyScan** · Next.js · TypeScript · Python
 <br>I trade US small caps from India, so my market opens in the evening. PennyScan watches every mover live and works out the odds that a stock runs 20% before it drops 10%, using a model I trained and tested on 15,000 past breakouts. Each pick comes with an entry, a target and an exit. It also reads the news and SEC filings, so I know whether a deal is behind the move or a share offering is about to sink it.
