@@ -3,9 +3,7 @@
   <img src="assets/hero-light.webp" alt="Suhail Siyad, software engineer: desktop AI apps, research tools, Android and the web" width="100%">
 </picture>
 
-I build software that people actually use day to day: a desktop AI assistant used by a researcher writing a thesis in Arabic, a market scanner I trade with every morning, a pipeline that writes, voices and edits YouTube videos on its own, and close to a hundred websites for businesses and contests.
-
-Most of my code lives in private repositories. The notes below say what each project does and how it is built. A walkthrough or a code review session is available on request.
+I build desktop apps, research tools and websites. Most of the code is private. Happy to walk you through any of it.
 
 <p align="center"><img src="assets/divider-summer.webp" width="100%" alt=""></p>
 
@@ -22,48 +20,40 @@ Most of my code lives in private repositories. The notes below say what each pro
   </tr>
 </table>
 
-**Lumen**: a desktop AI assistant for academic work, for Windows
-<br><sub>Electron · plain JavaScript · Cloudflare Workers · ~57k lines · 270+ test files · 50+ releases in five weeks</sub>
+**Lumen** · <sub>Electron · JavaScript · Cloudflare Workers</sub>
+<br>An AI assistant for Windows, made for academic writing. A researcher uses it every day to write a thesis in Arabic. 50+ releases in five weeks.
 
-Chats in Arabic (including Darija), French and English. It edits files in a sandboxed workspace, writes finished Word and PDF documents up to thesis length with real references, and answers from a personal library of papers using OCR and cited passages. The renderer never sees an API key. Keys are encrypted with Windows DPAPI and sit behind a strict CSP. Friends get the app through my own installer and update channel: a Cloudflare Worker proxy with per-user limits, updates delivered in chunks through KV, and one-command rollback.
+**PennyScan** · <sub>Next.js · TypeScript · Python</sub>
+<br>The small-cap scanner I open every morning. Its most useful finding: most breakout signals lose money, so it mainly tells me which trades to skip.
 
-**PennyScan**: a research tool for US small-cap stocks
-<br><sub>Next.js 16 · React 19 · TypeScript · Python · GitHub Actions</sub>
+**ORB NOVA** · <sub>Python · FFmpeg · LLMs</sub>
+<br>Makes space-science videos for YouTube from start to finish: research, script, voice, footage, render.
 
-Live movers, a breakout radar, SEC dilution checks and news scoring, fed by Finnhub WebSockets, Alpaca, Nasdaq and EDGAR. Its scoring model was trained in Python and ported to TypeScript, with the two matching to six decimals, then checked walk-forward on 15,000+ real flags. A GitHub Actions job records fresh data every trading day. The most useful result was a negative one: buying every flag loses money after costs, so the app tells you when to skip a trade, not just when to take one.
-
-**ORB NOVA**: an automated studio for a space-science YouTube channel
-<br><sub>Python · Flask · FFmpeg · Colab GPUs · several LLM and TTS backends</sub>
-
-Picks topics, researches them, works the physics out in code before any script is written, writes for the ear, voices the narration, and plans footage sentence by sentence from a tagged library of ~6,000 public-domain clips. Then it mixes to broadcast loudness and renders. Scripts, voices and visuals are chosen by blind A/B tests with shuffled labels, not by taste alone.
-
-**WildGuard Kerala**: wildlife intrusion detection (MCA capstone)
-<br><sub>YOLO · Django · Hugging Face Spaces</sub>
-
-Spots elephants, tigers, leopards, wild boars and bears in camera and video feeds near villages and farmland, and raises an alert. I handled everything from dataset curation and training through to the web app and deployment.
+**WildGuard Kerala** · <sub>YOLO · Django</sub>
+<br>My MCA project. It spots elephants, tigers and other wild animals near farms and sends an alert.
 
 <p align="center"><img src="assets/divider-monsoon.webp" width="100%" alt=""></p>
 
-### Smaller things that work well
+### Smaller things
 
 <img src="assets/dock.webp" alt="App icons: DocPocket, Squish, Glossa, DramaShelf, VoiceType, Football TV and Control Panel" width="100%">
 
 | Project | What it does |
 |---|---|
-| **DocPocket** | PDF editor and converter that works offline on Android and iOS: MuPDF and Tesseract compiled to WebAssembly |
-| **Squish** | Hardware-aware image and video compressor: website, Android and iOS |
-| **Glossa** | Subtitles for Algerian, Moroccan and Tunisian Darija videos: transcribe, translate, burn in |
-| **DramaShelf** | Android app for short-form drama with search and a fast catalogue |
-| **VoiceType** | Offline dictation for Windows: double-tap Ctrl, a 0.6B streaming speech model running on the CPU |
-| **Revamplio** | Website audit SaaS: Playwright captures, rubric-based scoring, Django |
-| **Discord summarizer** | A bot that summarises busy channels and runs polls, trivia and a yearly "Wrapped" |
-| **Control Panel** | One local page that starts, stops and watches every dev server I run |
+| **DocPocket** | Offline PDF editor for Android and iOS |
+| **Squish** | Image and video compressor |
+| **Glossa** | Subtitles for Darija videos |
+| **DramaShelf** | Short-drama app for Android |
+| **VoiceType** | Offline dictation for Windows |
+| **Revamplio** | Website audits |
+| **Discord summarizer** | Sums up busy channels |
+| **Control Panel** | Starts and watches my local dev servers |
 
 <p align="center"><img src="assets/divider-dusk.webp" width="100%" alt=""></p>
 
 ### Websites
 
-Static and lightly interactive sites built for clients, redesign proposals and contest entries. All of them are live on GitHub Pages or their own domain.
+Sites for clients, redesign pitches and contests. All live.
 
 <img src="assets/websites.webp" alt="Twelve of the live websites" width="100%">
 
@@ -190,12 +180,5 @@ A set of redesigns for a project portfolio tool, plus analytics and graph work.
 </details>
 
 <p align="center"><img src="assets/divider-mist.webp" width="100%" alt=""></p>
-
-### How I work
-
-- **Measure before deciding.** Model choices, voices and trading rules are settled with held-out data and blind comparisons, and I write down the results that didn't work too.
-- **Security from the start.** Keys stay out of renderers and repositories, local servers check their Host header and use per-run tokens, and anything uploaded is treated as untrusted.
-- **Ship to real users.** Lumen went through 50+ releases driven by a real user's bug reports, each traced back to what they saw on screen.
-- **Spend little on compute.** Free tiers with key rotation and health checks, prompt caching that cut cost per conversation by more than half, and rented GPUs only when a job needs one.
 
 <sub>JavaScript · TypeScript · Python · Kotlin · Node · Electron · Next.js · React · Django · Flask · FFmpeg · WebGL · Cloudflare Workers · GitHub Actions</sub>
