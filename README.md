@@ -9,6 +9,8 @@ Most of my projects started as a fix for something that bugged me or a friend. N
 
 I've been freelancing since 2023 and finished my Master's in Computer Applications in 2026.
 
+If you're here for design, websites or anything visual, my portfolio shows that side best: **[suhailsiyad.com](https://suhailsiyad.com)**
+
 <p align="center"><img src="assets/divider-summer.webp" width="100%" alt=""></p>
 
 ### Selected work
@@ -31,7 +33,7 @@ I've been freelancing since 2023 and finished my Master's in Computer Applicatio
 <br>I trade US small caps from India, so my market opens in the evening. PennyScan watches every mover live and works out the odds that a stock runs 20% before it drops 10%, using a model I trained and tested on 15,000 past breakouts. Each pick comes with an entry, a target and an exit. It also reads the news and SEC filings, so I know whether a deal is behind the move or a share offering is about to sink it.
 
 **ORB NOVA** · Python · FFmpeg · LLMs
-<br>A space channel on YouTube that makes its own videos, start to finish. It checks the physics in code before it writes a word, so the numbers on screen are right. I picked the narrator in blind listening tests, render black holes and planets in Blender instead of using random stock footage, and run it all from a glass studio dashboard I designed.
+<br>My most complex pipeline: a space channel on YouTube where one command takes a topic all the way to an uploaded video. It researches the topic and works the physics out in Python before any script exists. Several models then write competing scripts and blind-judge each other. On rented Colab GPUs I fine-tuned a voice model, had a vision model on an A100 tag 6,400 clips, generated stills and AI footage, and rendered black holes and planets in Blender. Every shot is planned sentence by sentence and checked for the wrong planet, then mixed to broadcast loudness, all from a glass studio dashboard I designed.
 
 **WildGuard Kerala** · YOLO · Django
 <br>Elephants getting into farms is a big problem in Kerala. For my MCA project I trained a model on 11,000 images to spot elephants, tigers, leopards, boars and bears on camera. It only sends an alert when it's sure enough to be worth waking someone up.
@@ -194,5 +196,6 @@ A set of redesigns for a project portfolio tool, plus analytics and graph work.
 - **AI training work (2026):** I graded coding agents against detailed rubrics (correctness, honesty, scope, code quality), wrote up why one solution beat another, and built tasks to stump the models.
 - **My workflow:** Claude Code, Codex and Antigravity sit next to my editor. I decide the architecture and the look, they draft and test, and I review what they write.
 - **Models in my apps:** DeepSeek through OpenRouter, Gemini for vision and speech, Deepgram for transcription, Groq, Cohere and Cloudflare as backups, and Whisper or YOLO locally when it should work offline. Keys rotate and providers switch when one goes down.
+- **Scheduling:** GitHub Actions' own scheduler often skips or runs late, so cron-job.org triggers my jobs, like PennyScan's daily market captures and the Discord bot's keep-alive pings, with GitHub's schedule as the backup.
 
 <sub>JavaScript · TypeScript · Python · Kotlin · Node · Electron · Next.js · React · Django · Flask · FFmpeg · WebGL · Cloudflare Workers · GitHub Actions</sub>
