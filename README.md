@@ -20,16 +20,16 @@ I build desktop apps, research tools and websites. Most of the code is private. 
   </tr>
 </table>
 
-**Lumen** · <sub>Electron · JavaScript · Cloudflare Workers</sub>
+**Lumen** · Electron · JavaScript · Cloudflare Workers
 <br>An AI assistant for Windows, made for academic writing. A researcher uses it every day to write a thesis in Arabic. 50+ releases in five weeks.
 
-**PennyScan** · <sub>Next.js · TypeScript · Python</sub>
+**PennyScan** · Next.js · TypeScript · Python
 <br>The small-cap scanner I open every morning. Its most useful finding: most breakout signals lose money, so it mainly tells me which trades to skip.
 
-**ORB NOVA** · <sub>Python · FFmpeg · LLMs</sub>
+**ORB NOVA** · Python · FFmpeg · LLMs
 <br>Makes space-science videos for YouTube from start to finish: research, script, voice, footage, render.
 
-**WildGuard Kerala** · <sub>YOLO · Django</sub>
+**WildGuard Kerala** · YOLO · Django
 <br>My MCA project. It spots elephants, tigers and other wild animals near farms and sends an alert.
 
 <p align="center"><img src="assets/divider-monsoon.webp" width="100%" alt=""></p>
