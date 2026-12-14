@@ -19,7 +19,7 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 ### Lumen
 
-A desktop AI that writes full-length theses in Arabic, English and French, properly typeset, with citations from real academic sources and answers traced to the exact passage in your own papers, even scanned ones. It understands Moroccan and Algerian Darija, keeps API keys off the user's PC behind my own Cloudflare server, and has had 52 releases in five weeks, each one chasing something I wasn't happy with yet. 57,000 lines of code, built for a friend.
+A desktop AI that writes full-length theses in Arabic, English and French, typeset for print, with citations pulled from academic databases and answers traced to the exact passage in your own papers, even scanned ones. It understands Moroccan and Algerian Darija, keeps API keys off the user's PC behind my own Cloudflare server, and has had 52 releases in five weeks, each one chasing something I wasn't happy with yet. 57,000 lines of code, built for a friend.
 
 `Electron` `JavaScript` `Cloudflare Workers`
 
