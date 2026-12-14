@@ -19,57 +19,25 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 ### Lumen
 
-A desktop AI that writes full-length theses in Arabic, English and French, properly typeset and cited from real academic sources, and tested in all three languages. I built it for a friend: 57,000 lines of code, 52 releases in five weeks, and my own server and update system behind it.
+A desktop AI that writes full-length theses in Arabic, English and French, properly typeset, with citations from real academic sources and answers traced to the exact passage in your own papers, even scanned ones. It understands Moroccan and Algerian Darija, keeps API keys off the user's PC behind my own Cloudflare server, and has had 52 releases in five weeks, each one chasing something I wasn't happy with yet. 57,000 lines of code, built for a friend.
 
 `Electron` `JavaScript` `Cloudflare Workers`
-
-<details>
-<summary>What makes it special</summary>
-
-- **It writes the finished document, not just replies.** Word and PDF files up to full thesis length, properly typeset in Arabic, with references pulled from academic sources like CORE, Zenodo and Europe PMC, so the citations exist.
-- **It reads your own papers.** Even scanned PDFs go through offline OCR in Arabic, French and English, and every answer points to the passage it came from.
-- **It speaks the way people actually write.** Moroccan and Algerian Darija in Arabic or Latin letters, plus French and English, with the whole interface mirrored right to left.
-- **Nothing sensitive on the user's PC.** Requests go through my own Cloudflare Worker with per-user limits, API keys stay encrypted, and the app window is sandboxed.
-- **Its own release system.** 52 updates in five weeks, delivered in chunks with one-command rollback. Each one chased something I wasn't happy with yet: a reply that felt slow, an Arabic PDF that wasn't typeset quite right, a screen that looked a little off. It even changes its look with the seasons.
-
-</details>
 
 <img src="assets/card-orbnova.webp" alt="ORB NOVA's studio library of published space videos" width="100%">
 
 ### ORB NOVA
 
-A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on my own GPU and on rented A100s.
+A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics in Python, has several models write and blind-judge competing scripts, narrates with IndexTTS-2 and edits the finished video, checking every shot for the wrong planet. The heavy work runs on my own GPU and rented A100s, from fine-tuning a voice model and tagging 6,400 clips to rendering black holes in Blender.
 
 `Python` `FFmpeg` `LLMs`
-
-<details>
-<summary>How the pipeline works</summary>
-
-- **Facts first.** It researches the topic and works the physics out in Python before any script exists, so the numbers on screen are right.
-- **Scripts compete.** Several models write competing scripts and blind-judge each other.
-- **Heavy lifting on rented GPUs.** On Colab it voices the narration with IndexTTS-2, which won my blind listening tests. There I also fine-tuned a backup voice model, had a vision model on an A100 tag 6,400 clips, generated stills and AI footage, and rendered black holes and planets in Blender.
-- **Checked shot by shot.** Every shot is planned sentence by sentence and checked for the wrong planet, then mixed to broadcast loudness.
-- **One place to run it.** All from a glass studio dashboard I designed.
-
-</details>
 
 <img src="assets/card-pennyscan.webp" alt="PennyScan's live breakout radar for small-cap stocks" width="100%">
 
 ### PennyScan
 
-My own trading terminal for US penny stocks. It watches every mover live, gives each one its odds of running 20% before it drops 10%, and hands me an entry, a target and an exit.
+My own trading terminal for US penny stocks, built around my evening market hours in India. It watches every mover live, gives each one its odds of running 20% before it drops 10% from a model tested on 15,000 past breakouts, and hands me an entry, a target and an exit. It reads the news and SEC filings too, so I know if a deal is behind the move or a share offering is about to sink it.
 
 `Next.js` `TypeScript` `Python`
-
-<details>
-<summary>How it works</summary>
-
-- **Built for my hours.** I trade from India, so my market opens in the evening.
-- **Live odds.** It works out the odds that a stock runs 20% before it drops 10%, using a model I trained and tested on 15,000 past breakouts.
-- **A full plan per pick.** Each one comes with an entry, a target and an exit.
-- **Reads the story behind the move.** News and SEC filings tell me whether a deal is driving it or a share offering is about to sink it.
-
-</details>
 
 <img src="assets/card-wildguard.webp" alt="WildGuard Kerala's landing page" width="100%">
 
