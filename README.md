@@ -26,8 +26,11 @@ If you're here for design, websites or anything visual, my portfolio shows that 
   </tr>
 </table>
 
-**Lumen** · Electron · JavaScript · Cloudflare Workers
-<br>A desktop AI that writes full-length theses in Arabic, English and French, properly typeset and cited from real academic sources, and tested in all three languages. I built it for a friend: 57,000 lines of code, 52 releases in five weeks, and my own server and update system behind it.
+<img src="assets/title-lumen.webp" alt="Lumen" width="100%">
+
+A desktop AI that writes full-length theses in Arabic, English and French, properly typeset and cited from real academic sources, and tested in all three languages. I built it for a friend: 57,000 lines of code, 52 releases in five weeks, and my own server and update system behind it.
+
+`Electron` `JavaScript` `Cloudflare Workers`
 
 <details>
 <summary>What makes it special</summary>
@@ -40,8 +43,11 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 </details>
 
-**ORB NOVA** · Python · FFmpeg · LLMs
-<br>A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on my own GPU and on rented A100s.
+<img src="assets/title-orbnova.webp" alt="ORB NOVA" width="100%">
+
+A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on my own GPU and on rented A100s.
+
+`Python` `FFmpeg` `LLMs`
 
 <details>
 <summary>How the pipeline works</summary>
@@ -54,8 +60,11 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 </details>
 
-**PennyScan** · Next.js · TypeScript · Python
-<br>My own trading terminal for US penny stocks. It watches every mover live, gives each one its odds of running 20% before it drops 10%, and hands me an entry, a target and an exit.
+<img src="assets/title-pennyscan.webp" alt="PennyScan" width="100%">
+
+My own trading terminal for US penny stocks. It watches every mover live, gives each one its odds of running 20% before it drops 10%, and hands me an entry, a target and an exit.
+
+`Next.js` `TypeScript` `Python`
 
 <details>
 <summary>How it works</summary>
@@ -67,8 +76,11 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 </details>
 
-**WildGuard Kerala** · YOLO · Django
-<br>Elephants getting into farms is a big problem in Kerala. For my MCA project I trained a model on 11,000 images to spot elephants, tigers, leopards, boars and bears on camera. It only sends an alert when it's sure enough to be worth waking someone up.
+<img src="assets/title-wildguard.webp" alt="WildGuard Kerala" width="100%">
+
+Elephants getting into farms is a big problem in Kerala. For my MCA project I trained a model on 11,000 images to spot elephants, tigers, leopards, boars and bears on camera. It only sends an alert when it's sure enough to be worth waking someone up.
+
+`YOLO` `Django`
 
 <p align="center"><img src="assets/divider-monsoon.webp" width="100%" alt=""></p>
 
