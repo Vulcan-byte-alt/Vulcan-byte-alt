@@ -27,7 +27,7 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 </table>
 
 **Lumen** · Electron · JavaScript · Cloudflare Workers
-<br>A friend was writing a thesis in Arabic and asked if I could help. I ended up building a desktop app around how a thesis actually gets written.
+<br>A desktop AI that writes full-length theses in Arabic, English and French, properly typeset and cited from real academic sources, and tested in all three languages. I built it for a friend: 57,000 lines of code, 52 releases in five weeks, and my own server and update system behind it.
 
 <details>
 <summary>What makes it special</summary>
@@ -41,7 +41,7 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 </details>
 
 **ORB NOVA** · Python · FFmpeg · LLMs
-<br>My most complex pipeline: a space channel on YouTube where one command takes a topic all the way to an uploaded video.
+<br>A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on rented A100 GPUs.
 
 <details>
 <summary>How the pipeline works</summary>
@@ -55,12 +55,13 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 </details>
 
 **PennyScan** · Next.js · TypeScript · Python
-<br>I trade US small caps from India, so my market opens in the evening. PennyScan is what I trade with.
+<br>My own trading terminal for US penny stocks. It watches every mover live, gives each one its odds of running 20% before it drops 10%, and hands me an entry, a target and an exit.
 
 <details>
 <summary>How it works</summary>
 
-- **Live odds.** It watches every mover live and works out the odds that a stock runs 20% before it drops 10%, using a model I trained and tested on 15,000 past breakouts.
+- **Built for my hours.** I trade from India, so my market opens in the evening.
+- **Live odds.** It works out the odds that a stock runs 20% before it drops 10%, using a model I trained and tested on 15,000 past breakouts.
 - **A full plan per pick.** Each one comes with an entry, a target and an exit.
 - **Reads the story behind the move.** News and SEC filings tell me whether a deal is driving it or a share offering is about to sink it.
 
