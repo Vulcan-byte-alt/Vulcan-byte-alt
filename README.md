@@ -41,7 +41,7 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 </details>
 
 **ORB NOVA** · Python · FFmpeg · LLMs
-<br>A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on rented A100 GPUs.
+<br>A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on my own GPU and on rented A100s.
 
 <details>
 <summary>How the pipeline works</summary>
