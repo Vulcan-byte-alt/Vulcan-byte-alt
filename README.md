@@ -1,15 +1,26 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Suhail Siyad: desktop AI apps, research tools, Android and the web" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+  <img src="assets/hero-light.webp" alt="Suhail Siyad, software engineer: desktop AI apps, research tools, Android and the web" width="100%">
 </picture>
 
 I build software that people actually use day to day: a desktop AI assistant used by a researcher writing a thesis in Arabic, a market scanner I trade with every morning, a pipeline that writes, voices and edits YouTube videos on its own, and close to a hundred websites for businesses and contests.
 
 Most of my code lives in private repositories. The notes below say what each project does and how it is built. A walkthrough or a code review session is available on request.
 
----
+<p align="center"><img src="assets/divider-summer.webp" width="100%" alt=""></p>
 
 ### Selected work
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/card-lumen.webp" alt="Lumen, a desktop AI assistant, answering a question about a research paper"><br><b>Lumen</b> · desktop AI for academic work</td>
+    <td width="50%"><img src="assets/card-pennyscan.webp" alt="PennyScan's live breakout radar for small-cap stocks"><br><b>PennyScan</b> · small-cap research and breakout radar</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/card-orbnova.webp" alt="ORB NOVA's studio library of published space videos"><br><b>ORB NOVA</b> · automated space-science video studio</td>
+    <td width="50%"><img src="assets/card-wildguard.webp" alt="WildGuard Kerala's landing page"><br><b>WildGuard Kerala</b> · wildlife intrusion detection</td>
+  </tr>
+</table>
 
 **Lumen**: a desktop AI assistant for academic work, for Windows
 <br><sub>Electron · plain JavaScript · Cloudflare Workers · ~57k lines · 270+ test files · 50+ releases in five weeks</sub>
@@ -31,7 +42,11 @@ Picks topics, researches them, works the physics out in code before any script i
 
 Spots elephants, tigers, leopards, wild boars and bears in camera and video feeds near villages and farmland, and raises an alert. I handled everything from dataset curation and training through to the web app and deployment.
 
-**Smaller things that work well**
+<p align="center"><img src="assets/divider-monsoon.webp" width="100%" alt=""></p>
+
+### Smaller things that work well
+
+<img src="assets/dock.webp" alt="App icons: DocPocket, Squish, Glossa, DramaShelf, VoiceType, Football TV and Control Panel" width="100%">
 
 | Project | What it does |
 |---|---|
@@ -44,11 +59,13 @@ Spots elephants, tigers, leopards, wild boars and bears in camera and video feed
 | **Discord summarizer** | A bot that summarises busy channels and runs polls, trivia and a yearly "Wrapped" |
 | **Control Panel** | One local page that starts, stops and watches every dev server I run |
 
----
+<p align="center"><img src="assets/divider-dusk.webp" width="100%" alt=""></p>
 
 ### Websites
 
 Static and lightly interactive sites built for clients, redesign proposals and contest entries. All of them are live on GitHub Pages or their own domain.
+
+<img src="assets/websites.webp" alt="Twelve of the live websites" width="100%">
 
 **On their own domains:** [alleppeyhomes.com](https://alleppeyhomes.com/) · [mdicera.com](http://www.mdicera.com/) · [theprimebyte.com](https://theprimebyte.com/)
 
@@ -172,7 +189,7 @@ A set of redesigns for a project portfolio tool, plus analytics and graph work.
 | [Planar graph visualizer](https://vulcan-byte-alt.github.io/Planar/) | Triangulated planar graphs |
 </details>
 
----
+<p align="center"><img src="assets/divider-mist.webp" width="100%" alt=""></p>
 
 ### How I work
 
