@@ -15,7 +15,7 @@ I've been freelancing since 2023 and finished my Master's in Computer Applicatio
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/card-lumen.webp" alt="Lumen, a desktop AI assistant, answering a question about a research paper"><br><b>Lumen</b> · desktop AI for academic work</td>
+    <td width="50%"><img src="assets/card-lumen-v2.webp" alt="Lumen, a desktop AI assistant, answering a question about a research paper"><br><b>Lumen</b> · desktop AI for academic work</td>
     <td width="50%"><img src="assets/card-pennyscan.webp" alt="PennyScan's live breakout radar for small-cap stocks"><br><b>PennyScan</b> · small-cap research and breakout radar</td>
   </tr>
   <tr>
