@@ -15,7 +15,7 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 ### Selected work
 
-<img src="assets/card-lumen-v7.webp" alt="Lumen, a desktop AI assistant, answering a question about a research paper" width="100%">
+<img src="assets/card-lumen-v8.webp" alt="Lumen, a desktop AI assistant, answering a question about a research paper" width="100%">
 
 ### Lumen
 
