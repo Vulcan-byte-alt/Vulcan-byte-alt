@@ -53,11 +53,15 @@ I build desktop apps, research tools and websites. Most of the code is private. 
 
 ### Websites
 
-Sites for clients, redesign pitches and contests. All live.
+Sites I built for clients, redesign pitches and contests.
 
 <img src="assets/websites.webp" alt="Twelve of the live websites" width="100%">
 
+#### Every one is live, click through
+
 **On their own domains:** [alleppeyhomes.com](https://alleppeyhomes.com/) · [mdicera.com](http://www.mdicera.com/) · [theprimebyte.com](https://theprimebyte.com/)
+
+The rest, by type (tap to open):
 
 <details>
 <summary><b>Health and wellness</b> (8)</summary>
