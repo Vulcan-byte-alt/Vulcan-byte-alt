@@ -25,7 +25,7 @@ A desktop AI for academic work that started from a need and is now heading to a 
 
 `Electron` `JavaScript` `Cloudflare Workers`
 
-<img src="assets/card-orbnova.webp" alt="ORB NOVA's studio library of published space videos" width="100%">
+<img src="assets/card-orbnova-v2.webp" alt="ORB NOVA's studio library of published space videos" width="100%">
 
 ### ORB NOVA
 
