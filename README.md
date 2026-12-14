@@ -19,7 +19,9 @@ If you're here for design, websites or anything visual, my portfolio shows that 
 
 ### Lumen
 
-A desktop AI that writes full-length theses in Arabic, English and French, typeset for print, with citations pulled from academic databases and answers traced to the exact passage in your own papers, even scanned ones. It understands Moroccan and Algerian Darija, keeps API keys off the user's PC behind my own Cloudflare server, and has had 52 releases in five weeks, each one chasing something I wasn't happy with yet. 57,000 lines of code, built for a friend.
+A desktop AI for academic work that started from a need and is now heading to a wider audience. 57,000 lines of code and 52 releases in five weeks.
+
+**Thesis-length documents in Arabic, English and French** · **Cited from academic databases** · **Answers traced to the exact passage, even in scanned papers** · **Moroccan and Algerian Darija** · **Keys kept off the user's PC by my own Cloudflare server**
 
 `Electron` `JavaScript` `Cloudflare Workers`
 
@@ -27,7 +29,9 @@ A desktop AI that writes full-length theses in Arabic, English and French, types
 
 ### ORB NOVA
 
-A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics in Python, has several models write and blind-judge competing scripts, narrates with IndexTTS-2 and edits the finished video, checking every shot for the wrong planet. The heavy work runs on my own GPU and rented A100s, from fine-tuning a voice model and tagging 6,400 clips to rendering black holes in Blender.
+A YouTube channel that runs itself: one command takes a space topic all the way to a finished video.
+
+**Physics worked out in Python first** · **Competing scripts, blind-judged** · **IndexTTS-2 narration** · **6,400 clips tagged on A100s** · **Black holes rendered in Blender** · **Every shot checked for the wrong planet**
 
 `Python` `FFmpeg` `LLMs`
 
@@ -35,7 +39,9 @@ A YouTube channel that runs itself. One command, and it researches a space topic
 
 ### PennyScan
 
-My own trading terminal for US penny stocks, built around my evening market hours in India. It watches every mover live, gives each one its odds of running 20% before it drops 10% from a model tested on 15,000 past breakouts, and hands me an entry, a target and an exit. It reads the news and SEC filings too, so I know if a deal is behind the move or a share offering is about to sink it.
+My own trading terminal for US penny stocks, built around my evening market hours in India.
+
+**Live odds of +20% before −10%** · **Model tested on 15,000 breakouts** · **Entry, target and exit for every pick** · **News and SEC filings read for each move**
 
 `Next.js` `TypeScript` `Python`
 
@@ -43,7 +49,9 @@ My own trading terminal for US penny stocks, built around my evening market hour
 
 ### WildGuard Kerala
 
-Elephants getting into farms is a big problem in Kerala. For my MCA project I trained a model on 11,000 images to spot elephants, tigers, leopards, boars and bears on camera. It only sends an alert when it's sure enough to be worth waking someone up.
+My MCA project: spots elephants, tigers, leopards, boars and bears near Kerala farms and sends an alert.
+
+**Trained on 11,000 images** · **Alerts only when it's sure enough to wake someone**
 
 `YOLO` `Django`
 
