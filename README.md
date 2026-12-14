@@ -26,7 +26,7 @@ If you're here for design, websites or anything visual, my portfolio shows that 
   </tr>
 </table>
 
-<img src="assets/title-lumen.webp" alt="Lumen" width="100%">
+<img src="assets/title-lumen-v2.webp" alt="Lumen" width="100%">
 
 A desktop AI that writes full-length theses in Arabic, English and French, properly typeset and cited from real academic sources, and tested in all three languages. I built it for a friend: 57,000 lines of code, 52 releases in five weeks, and my own server and update system behind it.
 
@@ -43,7 +43,7 @@ A desktop AI that writes full-length theses in Arabic, English and French, prope
 
 </details>
 
-<img src="assets/title-orbnova.webp" alt="ORB NOVA" width="100%">
+<img src="assets/title-orbnova-v2.webp" alt="ORB NOVA" width="100%">
 
 A YouTube channel that runs itself. One command, and it researches a space topic, works out the physics, writes the script, narrates it and edits the finished video, using models I run on my own GPU and on rented A100s.
 
@@ -60,7 +60,7 @@ A YouTube channel that runs itself. One command, and it researches a space topic
 
 </details>
 
-<img src="assets/title-pennyscan.webp" alt="PennyScan" width="100%">
+<img src="assets/title-pennyscan-v2.webp" alt="PennyScan" width="100%">
 
 My own trading terminal for US penny stocks. It watches every mover live, gives each one its odds of running 20% before it drops 10%, and hands me an entry, a target and an exit.
 
@@ -76,7 +76,7 @@ My own trading terminal for US penny stocks. It watches every mover live, gives 
 
 </details>
 
-<img src="assets/title-wildguard.webp" alt="WildGuard Kerala" width="100%">
+<img src="assets/title-wildguard-v2.webp" alt="WildGuard Kerala" width="100%">
 
 Elephants getting into farms is a big problem in Kerala. For my MCA project I trained a model on 11,000 images to spot elephants, tigers, leopards, boars and bears on camera. It only sends an alert when it's sure enough to be worth waking someone up.
 
