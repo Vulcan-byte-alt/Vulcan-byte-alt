@@ -33,7 +33,7 @@ Spots elephants, tigers, leopards, wild boars and bears in camera and video feed
 
 **Smaller things that work well**
 
-| | |
+| Project | What it does |
 |---|---|
 | **DocPocket** | PDF editor and converter that works offline on Android and iOS: MuPDF and Tesseract compiled to WebAssembly |
 | **Squish** | Hardware-aware image and video compressor: website, Android and iOS |
