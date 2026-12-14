@@ -12,7 +12,7 @@ Most of my code lives in private repositories. The notes below say what each pro
 ### Selected work
 
 **Lumen**: a desktop AI assistant for academic work, for Windows
-<br><sub>Electron · plain JavaScript · Cloudflare Workers · ~57k lines · 270+ test files · 32 releases</sub>
+<br><sub>Electron · plain JavaScript · Cloudflare Workers · ~57k lines · 270+ test files · 50+ releases in five weeks</sub>
 
 Chats in Arabic (including Darija), French and English. It edits files in a sandboxed workspace, writes finished Word and PDF documents up to thesis length with real references, and answers from a personal library of papers using OCR and cited passages. The renderer never sees an API key. Keys are encrypted with Windows DPAPI and sit behind a strict CSP. Friends get the app through my own installer and update channel: a Cloudflare Worker proxy with per-user limits, updates delivered in chunks through KV, and one-command rollback.
 
@@ -178,7 +178,7 @@ A set of redesigns for a project portfolio tool, plus analytics and graph work.
 
 - **Measure before deciding.** Model choices, voices and trading rules are settled with held-out data and blind comparisons, and I write down the results that didn't work too.
 - **Security from the start.** Keys stay out of renderers and repositories, local servers check their Host header and use per-run tokens, and anything uploaded is treated as untrusted.
-- **Ship to real users.** Lumen went through 32 releases driven by a real user's bug reports, each traced back to what they saw on screen.
+- **Ship to real users.** Lumen went through 50+ releases driven by a real user's bug reports, each traced back to what they saw on screen.
 - **Spend little on compute.** Free tiers with key rotation and health checks, prompt caching that cut cost per conversation by more than half, and rented GPUs only when a job needs one.
 
 <sub>JavaScript · TypeScript · Python · Kotlin · Node · Electron · Next.js · React · Django · Flask · FFmpeg · WebGL · Cloudflare Workers · GitHub Actions</sub>
