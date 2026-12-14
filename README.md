@@ -5,15 +5,9 @@
 
 Hi, I'm Suhail. Glad you found your way here. Let me show you what I've been working on.
 
-Most of my projects started as a fix for something that bugged me or a friend. Now that anyone can build an app in an afternoon with AI tools, I care more about what a prompt can't give you: a bespoke look and the small details. I'll sit with a screen for hours until it's exactly how I want it.
+Most of my projects started as a fix for something that bugged me or a friend. Now that anyone can build an app in an afternoon with AI tools, I care about what a prompt can't give you: a bespoke look and the small details. I'll sit with a screen for hours until it's right.
 
-I started freelancing in 2023, building websites for clients and design contests, and finished my Master's in Computer Applications in 2026.
-
-In 2026 I also worked on AI data training platforms, grading coding agents' work against detailed rubrics. I scored each run on dimensions like correctness, honesty, scope and code quality, wrote up why one agent's solution beat another's, and built tasks designed to stump the models and find where they break.
-
-I build with Claude Code, Codex and Antigravity open next to my editor, like a team I direct. I decide the architecture and the look, they draft and test, and I review what they write the same way I graded agents' work. It lets me move fast without lowering the bar.
-
-Inside my apps I pick whichever model fits the job: DeepSeek through OpenRouter for Lumen's chats, Gemini for vision and speech in my screen translator and subtitle tools, Deepgram for transcription, and Groq, Cohere and Cloudflare Workers AI as backups. When something should work offline, it runs locally with Whisper or YOLO. Every app rotates its keys and switches to another provider when one goes down.
+I've been freelancing since 2023 and finished my Master's in Computer Applications in 2026.
 
 <p align="center"><img src="assets/divider-summer.webp" width="100%" alt=""></p>
 
@@ -194,5 +188,11 @@ A set of redesigns for a project portfolio tool, plus analytics and graph work.
 </details>
 
 <p align="center"><img src="assets/divider-mist.webp" width="100%" alt=""></p>
+
+### How I build
+
+- **AI training work (2026):** I graded coding agents against detailed rubrics (correctness, honesty, scope, code quality), wrote up why one solution beat another, and built tasks to stump the models.
+- **My workflow:** Claude Code, Codex and Antigravity sit next to my editor. I decide the architecture and the look, they draft and test, and I review what they write.
+- **Models in my apps:** DeepSeek through OpenRouter, Gemini for vision and speech, Deepgram for transcription, Groq, Cohere and Cloudflare as backups, and Whisper or YOLO locally when it should work offline. Keys rotate and providers switch when one goes down.
 
 <sub>JavaScript · TypeScript · Python · Kotlin · Node · Electron · Next.js · React · Django · Flask · FFmpeg · WebGL · Cloudflare Workers · GitHub Actions</sub>
