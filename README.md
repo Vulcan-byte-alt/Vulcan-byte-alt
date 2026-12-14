@@ -3,7 +3,9 @@
   <img src="assets/hero-light.webp" alt="Suhail Siyad, software engineer: desktop AI apps, research tools, Android and the web" width="100%">
 </picture>
 
-I build desktop apps, research tools and websites. Most of the code is private. Happy to walk you through any of it.
+Most of my projects started as a fix for something that bugged me or a friend. Now that anyone can build an app in an afternoon with AI tools, I care more about what a prompt can't give you: a bespoke look and the small details. I'll sit with a screen for hours until it's exactly how I want it.
+
+I started freelancing in 2023, building websites for clients and design contests, and finished my Master's in Computer Applications in 2026. In 2026 I also did AI training work, comparing how coding agents handled the same task and writing up which one got it right and why. I use Claude Code, Codex and Antigravity every day in my own projects.
 
 <p align="center"><img src="assets/divider-summer.webp" width="100%" alt=""></p>
 
@@ -21,16 +23,16 @@ I build desktop apps, research tools and websites. Most of the code is private. 
 </table>
 
 **Lumen** · Electron · JavaScript · Cloudflare Workers
-<br>An AI assistant for Windows, made for academic writing. A researcher uses it every day to write a thesis in Arabic. 50+ releases in five weeks.
+<br>A friend was writing a thesis in Arabic and asked if I could help. I ended up building a whole app for it. It's had 52 updates in five weeks, each one chasing something I wasn't happy with yet: a reply that felt slow, an Arabic PDF that wasn't typeset quite right, a screen that looked a little off. It even changes its look with the seasons.
 
 **PennyScan** · Next.js · TypeScript · Python
-<br>The small-cap scanner I open every morning. Its most useful finding: most breakout signals lose money, so it mainly tells me which trades to skip.
+<br>I trade US small caps from India, so my market opens in the evening. PennyScan watches every mover live and works out the odds that a stock runs 20% before it drops 10%, using a model I trained and tested on 15,000 past breakouts. Each pick comes with an entry, a target and an exit. It also reads the news and SEC filings, so I know whether a deal is behind the move or a share offering is about to sink it.
 
 **ORB NOVA** · Python · FFmpeg · LLMs
-<br>Makes space-science videos for YouTube from start to finish: research, script, voice, footage, render.
+<br>A space channel on YouTube that makes its own videos, start to finish. It checks the physics in code before it writes a word, so the numbers on screen are right. I picked the narrator in blind listening tests, render black holes and planets in Blender instead of using random stock footage, and run it all from a glass studio dashboard I designed.
 
 **WildGuard Kerala** · YOLO · Django
-<br>My MCA project. It spots elephants, tigers and other wild animals near farms and sends an alert.
+<br>Elephants getting into farms is a big problem in Kerala. For my MCA project I trained a model on 11,000 images to spot elephants, tigers, leopards, boars and bears on camera. It only sends an alert when it's sure enough to be worth waking someone up.
 
 <p align="center"><img src="assets/divider-monsoon.webp" width="100%" alt=""></p>
 
@@ -53,7 +55,7 @@ I build desktop apps, research tools and websites. Most of the code is private. 
 
 ### Websites
 
-Sites I built for clients, redesign pitches and contests.
+About 90 sites for clients, pitches and contests, from houseboat stays in Alleppey to a rodeo in the US.
 
 <img src="assets/websites.webp" alt="Twelve of the live websites" width="100%">
 
