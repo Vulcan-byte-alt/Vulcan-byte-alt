@@ -5,7 +5,7 @@
 
 Most of my projects started as a fix for something that bugged me or a friend. Now that anyone can build an app in an afternoon with AI tools, I care more about what a prompt can't give you: a bespoke look and the small details. I'll sit with a screen for hours until it's exactly how I want it.
 
-I started freelancing in 2023, building websites for clients and design contests, and finished my Master's in Computer Applications in 2026. In 2026 I also did AI training work, comparing how coding agents handled the same task and writing up which one got it right and why. I use Claude Code, Codex and Antigravity every day in my own projects.
+I started freelancing in 2023, building websites for clients and design contests, and finished my Master's in Computer Applications in 2026. In 2026 I also worked on AI data training platforms, grading coding agents' work against detailed rubrics. I scored each run on dimensions like correctness, honesty, scope and code quality, wrote up why one agent's solution beat another's, and built tasks designed to stump the models and find where they break. I use Claude Code, Codex and Antigravity every day in my own projects.
 
 <p align="center"><img src="assets/divider-summer.webp" width="100%" alt=""></p>
 
